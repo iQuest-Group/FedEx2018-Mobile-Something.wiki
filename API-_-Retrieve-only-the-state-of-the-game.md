@@ -6,7 +6,8 @@ GET /api/game/state
 {
   "board": "0,0,0,0,0,0,0,0,0",
   "gameState": 1,
-  "nextPlayer": "bd811fb15d944761bc25680de5bd9cbf"
+  "nextPlayer": "0ab739f4-fdbf-4f87-b110-eeddfff0f36f",
+  "winner": null
 }
 ```
 
