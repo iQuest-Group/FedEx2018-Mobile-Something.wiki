@@ -2,7 +2,7 @@
 PUT /api/game/reset
 
 # Request:
-<none>
+_none_
 
 # Response:
-<none>
+_none_
