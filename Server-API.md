@@ -9,3 +9,6 @@ POST /api/game/register
 
 POST /api/game/move
 [[Perform a move|API _ Perform a move]]
+
+PUT /api/game/reset
+[[Reset Game|API _ Reset Game]]
