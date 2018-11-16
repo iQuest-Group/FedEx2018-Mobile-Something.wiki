@@ -10,4 +10,12 @@ GET /api/game/state
 }
 ```
 
+## board
+A list of 9 values representing the state of the cells.
+Each item can have one of the following values:
+- 0 = empty
+- 1 = X
+- 2 = O
+
+## gameState 
 A list of values for gameState can be found here: [[GameState|API _ GameState]]
