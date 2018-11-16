@@ -1,3 +1,6 @@
+# Description
+Provide full information about the game.
+
 # Syntax
 GET /api/game
 
@@ -17,3 +20,5 @@ GET /api/game
   "nextPlayer": "bd811fb15d944761bc25680de5bd9cbf"
 }
 ```
+
+A list of values for gameState can be found here: [[GameState|API _ GameState]]
